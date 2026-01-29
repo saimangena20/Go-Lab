@@ -1,0 +1,8 @@
+[
+    {"Name":"Sandhya","Gender":"Female","Physics":85,"Maths":92,"English":78},
+    {"Name":"Ramya","Gender":"Female","Physics":82,"Maths":78,"English":83},
+    {"Name":"Sai","Gender":"Male","Physics":95,"Maths":85,"English":80},
+    {"Name":"Varsha","Gender":"Female","Physics":50,"Maths":86,"English":72},
+    {"Name":"Eswar","Gender":"Male","Physics":72,"Maths":89,"English":70},
+    {"Name":"Swamy","Gender":"Male","Physics":82,"Maths":79,"English":75}
+]
